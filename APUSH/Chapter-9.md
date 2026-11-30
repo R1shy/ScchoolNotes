@@ -1,5 +1,5 @@
 
-## 1828 election man
+## 1828 election map
 Andrew Jackson is way more popular
 He wins a simple majority in the popular and electoral vote
 Trump and Jackson both use the idea that the system is rigged against them to rile up their supporters
@@ -11,8 +11,6 @@ very few states had UWMS AKA any white man including poor white ones can vote
 Lots of Jackson supporters say that he caused them to be able to vote
 but really it was up to the states
 Also Jackson was voted into office *by* the poor white men who people claim he gave suffrage to
-
-
 ## Cherokee vs. Georgia
 When Jackson becomes president there is a problem in Georgia
 The US made a bunch of treaties with the Cherokee to not settle on the Cherokee's land

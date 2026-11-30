@@ -1,4 +1,4 @@
-## 1607 - 1718
+# 1607 - 1718
 
 in 1607 the first of the 13 original colonies was founded
 in 1718ish the last of the 13 original colonies was founded
