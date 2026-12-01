@@ -34,9 +34,23 @@
               "icon": "lucide-file",
               "title": "CompositionOfFuncs"
             }
+          },
+          {
+            "id": "368be3c117a25bf0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CW-12-01-2026.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CW-12-01-2026"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -221,10 +235,13 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "1375dcad8c087cad",
+  "active": "368be3c117a25bf0",
   "lastOpenFiles": [
-    "HW-11-16-2026.md",
+    "Untitled 1.md",
+    "Untitled.md",
+    "CW-12-01-2026.md",
     "CompositionOfFuncs.md",
+    "HW-11-16-2026.md",
     "Hyperbolas.md",
     "USub.md",
     "HW-11-13-2026.md",
@@ -247,9 +264,6 @@
     "ExponentsPracticeTestAnswers.md",
     "HW-10-30-2026.md",
     "InterestEquations.md",
-    "ExponentEquationsAndStuff.md",
-    "ExpEquations.md",
-    "ExponentsAndStuff.md",
     "graphs/desmos-graph-41209a266e6442a4db27298cad73855a1752414ee341ac9564ead07c8858f80e.svg",
     "graphs/desmos-graph-f84b854f70bdc9cf81517b608bbd83562e7125a639359ba52366290cd4b5ded1.svg",
     "graphs/desmos-graph-3c695d94d42a3426f034d9c2b630d12092ef907667f854070737311131bf36ec.svg",
