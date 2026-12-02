@@ -8,49 +8,35 @@
         "type": "tabs",
         "children": [
           {
-            "id": "4aecdc1359e4dc0d",
+            "id": "d90628e89bd478a3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HW-11-16-2026.md",
+                "file": "FindTheInverse.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "HW-11-16-2026"
+              "title": "FindTheInverse"
             }
           },
           {
-            "id": "1375dcad8c087cad",
+            "id": "b35340bde145f947",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CompositionOfFuncs.md",
+                "file": "HW-02-12-2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CompositionOfFuncs"
-            }
-          },
-          {
-            "id": "368be3c117a25bf0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CW-12-01-2026.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "CW-12-01-2026"
+              "title": "HW-02-12-2026"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -235,12 +221,25 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "368be3c117a25bf0",
+  "active": "b35340bde145f947",
   "lastOpenFiles": [
-    "Untitled 1.md",
-    "Untitled.md",
-    "CW-12-01-2026.md",
+    "graphs/desmos-graph-c5c81c06d72983751dbf8d42c2bf57d9cd7c4eed7d596a1368da80b9ff98436b.svg",
+    "graphs/desmos-graph-2410b5d8c830da25636c8b6da155a3cfee52660ce43426c9f2e1827f7d9eedf5.svg",
+    "graphs/desmos-graph-e9c291f33c2a8022d379a9f1a42c464b231f11430c1ce60a8ba2a88ac568d11a.svg",
+    "graphs/desmos-graph-986dda71ba60bb1ab5509eef1abc9613208b0316887dd6a71f93dc87846d8234.svg",
+    "graphs/desmos-graph-8da46803b30d9df463277eaa71e4cf5bc97f64c01e933695e5033f20801fdace.svg",
+    "graphs/desmos-graph-e5527d996f6184245d48682298e83679f4d8f96e542c306ec131c4ddd38f0271.svg",
+    "graphs/desmos-graph-cc9d13c8d2a46fe3b4f3e13d614e08c3ea7bd24f1bb959fa218f4d8a2e7d9ad0.svg",
+    "graphs/desmos-graph-3fbe941d6caf6436e7a328fe6d4978210e41b9d2ef09fd024ff386ffbec8a61c.svg",
+    "graphs/desmos-graph-646b0bbbb6305917066beffac83c6bb1c9d8bd0b7902a346c619cfffb4ef0123.svg",
+    "graphs/desmos-graph-b27c6694aacc599ea3348c6e0f9baaf6f79b4eaf4ee5ad0c49cd03b67a4f820f.svg",
+    "graphs/desmos-graph-f8a41d7a5117de34d1f5873f22827616b232d6eba0ef20aefa645fb8703530af.svg",
+    "HW-02-12-2026.md",
+    "FindTheInverse.md",
+    "CW-12-02-2026.md",
     "CompositionOfFuncs.md",
+    "CW-12-01-2026.md",
+    "Untitled 1.md",
     "HW-11-16-2026.md",
     "Hyperbolas.md",
     "USub.md",
@@ -261,20 +260,7 @@
     "CW-08-21-2026.md",
     "CW-11-04-2026.md",
     "Exponents.pdf",
-    "ExponentsPracticeTestAnswers.md",
-    "HW-10-30-2026.md",
-    "InterestEquations.md",
-    "graphs/desmos-graph-41209a266e6442a4db27298cad73855a1752414ee341ac9564ead07c8858f80e.svg",
-    "graphs/desmos-graph-f84b854f70bdc9cf81517b608bbd83562e7125a639359ba52366290cd4b5ded1.svg",
-    "graphs/desmos-graph-3c695d94d42a3426f034d9c2b630d12092ef907667f854070737311131bf36ec.svg",
-    "graphs/desmos-graph-4724632770a75bd35281ea504d763c1651a537b8348594da736223d7383c584e.svg",
-    "graphs/desmos-graph-cf8b58664d99a4e0e643bf468b308539e52d1b770054d486a4800046f06f2886.svg",
-    "graphs/desmos-graph-5661469a806d7174c59dfc8f3a700166968c0c7d326cfc9fd80ff2fc07ef7ae4.svg",
     "Untitled",
-    "graphs/desmos-graph-a2f22f6d8bed6b39da5ba85962aaa89206e238d7b5301337004052b2a7a7b331.svg",
-    "graphs/desmos-graph-3c825fb5de8a33c5c34ccd38292a8466fb59cdda597a95810215fe9013986bd7.svg",
-    "graphs/desmos-graph-ea47a7dce282931aa647e91238a12ebcefa293ec074d4d75b4825c50a55f5829.svg",
-    "graphs/desmos-graph-ff6dd18f03c6efa46d618c665bcc314a8b9de8f763cfb6773c04afd1381fb71b.svg",
     "Quads09092026.pdf",
     "Quads09112026.pdf",
     "Quads09112026",
