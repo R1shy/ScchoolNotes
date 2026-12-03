@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Classwork/CW-12-01-2026.md",
+                "file": "Labs/StairRun.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CW-12-01-2026"
+              "title": "StairRun"
             }
           }
         ],
@@ -220,9 +220,10 @@
   },
   "active": "ce11783b01cb568d",
   "lastOpenFiles": [
+    "Classwork/CW-12-01-2026.md",
+    "Labs/StairRun.md",
     "Definitions/KinematicEquations.md",
     "Definitions/WorkAndKineticEnergy.md",
-    "Classwork/CW-12-01-2026.md",
     "Classwork/DoNows.md",
     "Definitions/Power.md",
     "Definitions/MiscImportantNotes.md"
