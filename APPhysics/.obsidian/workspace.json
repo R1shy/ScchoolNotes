@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Labs/StairRun.md",
+                "file": "Definitions/WorkAndKineticEnergy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "StairRun"
+              "title": "WorkAndKineticEnergy"
             }
           }
         ]
@@ -179,18 +179,24 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-excalidraw-plugin:New drawing": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
   "active": "ce11783b01cb568d",
   "lastOpenFiles": [
+<<<<<<< Updated upstream
+=======
+    "Definitions/ForceOfFriction.md",
+    "Labs/StairRun.md",
+    "Classwork/CW-12-01-2026.md",
+>>>>>>> Stashed changes
     "Definitions/KinematicEquations.md",
     "Labs/StairRun.md",
     "Classwork/CW-12-01-2026.md",

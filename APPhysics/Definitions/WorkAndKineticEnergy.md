@@ -12,14 +12,15 @@ $m =$ mass in kg
 $g$ = force of gravity $9.8\frac{m}{s^2}$
 $k =$ spring constant which is unit less
 $x =$ (when used with a spring equation) displacement of the spring from it's equilibrium length in meters
+$E_o =$ the initial energy1
 $v =$ speed in meters per second
 $W=F\cdot\Delta x$
 $W=F\cdot\Delta x\cdot\cos(\theta)$
 $KE=\frac{1}{2}mv^2$
 $PE_s=\frac{1}{2}kx^2$
 $PE_g=mgh$
-
-
+$E_o=E_F$
+$E_i=E_F$
 ## Practice Problems
 
 ### Ball 

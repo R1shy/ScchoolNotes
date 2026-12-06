@@ -1,4 +1,3 @@
-
 switch $x$ and $y$
 solve for $y$
 rename $y$ as $f^{-1}(x)$
