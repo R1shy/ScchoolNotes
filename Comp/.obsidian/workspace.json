@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LogTestCorrections.md",
+                "file": "HW-12-04-2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LogTestCorrections"
+              "title": "HW-12-04-2026"
             }
           }
         ]
@@ -196,6 +196,13 @@
   },
   "active": "400506a9da3f7c2c",
   "lastOpenFiles": [
-    "LogTestCorrections.md"
+    "LogTestCorrections.md",
+    "CW-12-07-2026.md",
+    "graphs/desmos-graph.png",
+    "graphs/desmos-graph-8fe9ddcafdfbbef5dad09c59bc79bf0983e2b58e0bf37dc61af105bb4d5738bb.svg",
+    "graphs/desmos-graph-db4ffb316a191ead077db3efb47f16c0ab30a78484fa2a539c20bff9effc6aec.svg",
+    "graphs/desmos-graph-d8205c39317b64fc6e974cb89aac47a885e8bd499ce6902b7e9c721b646beeef.svg",
+    "graphs/desmos-graph-5424391f8f97c650cc9c33592c9d0b87d5d2a4af6d355802bc6aca7be189c78e.svg",
+    "Untitled.md"
   ]
 }

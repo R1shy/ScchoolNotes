@@ -21,6 +21,9 @@ $PE_s=\frac{1}{2}kx^2$
 $PE_g=mgh$
 $E_o=E_F$
 $E_i=E_F$
+$ME=KE+PE_g$
+$KE_o+PE_{g_o}=KE_f+PE_{g_f}$
+$mgh=\frac{1}{2}mv^2$
 ## Practice Problems
 
 ### Ball 

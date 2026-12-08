@@ -113,7 +113,7 @@ The answer is because A while normal force will be perpendicular to surface the 
 
 
 ## 11/20/2026
-I think it is B because the forces must follow Newton's 3rd law and th elevator is decelerating meaning $v$ is not constant
+I think it is B because the forces must follow Newton's 3rd law and the elevator is decelerating meaning $v$ is not constant
 
 ## 12/01/2026
 $W=F\cdot200$
@@ -123,4 +123,6 @@ $2a\cdot200=30^2$
 $2a=450$
 $a=225$
 $W=999900\cdot200$
-$W=199980000$ or $W=1.9998e8$
+
+## 12/08/2026
+The beef has more energy because I can eat it
